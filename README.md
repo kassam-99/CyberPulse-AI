@@ -196,3 +196,8 @@ Contributions welcome — fork, branch, commit, and open a Pull Request 📬.
 
 ---
 Happy hacking — and only on networks you're authorized to test! 🔒💻
+
+---
+
+Built by **Kassam Dakhlalah** - Robotics & AI Developer, Dubai UAE. 
+Portfolio: **[kassam-dakhlalah.com](https://kassam-dakhlalah.com)** | [CV](https://kassam-dakhlalah.com/assets/Kassam-Dakhlalah-CV.pdf)
