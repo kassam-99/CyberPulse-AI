@@ -47,6 +47,27 @@ flowchart TD
   `wifi_data.csv` in the project root before running the notebook. It is
   git-ignored so raw capture data is never committed.
 
+## Hardware 📶
+
+The notebook itself runs on any computer. You only need Wi-Fi hardware to collect your own `wifi_data.csv`. Survey only networks you own or are authorized to assess.
+
+![From access points to the CSV file and the notebook](docs/capture_setup.png)
+
+### Parts 
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="50%"><img src="docs/components/usb_wifi.jpg" width="250" alt="USB Wi-Fi adapter with antenna"><br><b>USB Wi-Fi adapter</b><br>Any card that can scan is enough, built-in ones too</td>
+    <td align="center" valign="top" width="50%"><img src="docs/components/router.jpg" width="250" alt="Wi-Fi router (TP-Link AX1500)"><br><b>Wi-Fi router</b><br>The access points you survey</td>
+  </tr>
+</table>
+
+The photos show the type of part, not this exact build. Credits: [docs/CREDITS.md](docs/CREDITS.md).
+
+### Schematic 
+
+![USB Wi-Fi adapter on the survey laptop](docs/schematic_adapter.svg)
+
 ## Setup 🚀
 1. Clone the repository:
    ```bash
